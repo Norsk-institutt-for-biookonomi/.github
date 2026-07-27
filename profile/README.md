@@ -7,9 +7,9 @@ Welcome to the official GitHub presence of NIBIO – Norwegian Institute of Bioe
 ## 🔐 Security & Responsible Use
 To maintain a secure and compliant environment:
 
-Do not commit credentials, tokens, or sensitive data
-Follow NIBIO IT security guidelines
-Report vulnerabilities responsibly via our internal support channels
+Do not commit credentials, tokens, or sensitive data.
+Follow NIBIO IT security guidelines.
+Report vulnerabilities responsibly via our internal support channels.
 If you identify a potential security issue, do not open a public issue — contact IT directly.
 
 ---
